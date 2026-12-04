@@ -1,12 +1,150 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "SELECT",
+    "list": [
+      {
+        "d": false,
+        "name": "gender"
+      },
+      {
+        "d": false,
+        "name": "client_age"
+      },
+      {
+        "d": false,
+        "name": "year"
+      },
+      {
+        "d": false,
+        "name": "motor_vehicle_age"
+      },
+      {
+        "d": false,
+        "name": "motor_vehicle_power"
+      },
+      {
+        "d": false,
+        "name": "motor_second_driver"
+      },
+      {
+        "d": false,
+        "name": "num_policiesC"
+      },
+      {
+        "d": false,
+        "name": "metro_code"
+      },
+      {
+        "d": false,
+        "name": "motor_payment_method"
+      },
+      {
+        "d": false,
+        "name": "home_payment_method"
+      },
+      {
+        "d": false,
+        "name": "Insuredcapital_content_re"
+      },
+      {
+        "d": false,
+        "name": "Insuredcapital_continent_re"
+      },
+      {
+        "d": false,
+        "name": "appartment"
+      },
+      {
+        "d": false,
+        "name": "Client_Seniority"
+      },
+      {
+        "d": false,
+        "name": "Retention"
+      },
+      {
+        "d": false,
+        "name": "NClaims1"
+      },
+      {
+        "d": false,
+        "name": "NClaims2"
+      },
+      {
+        "d": false,
+        "name": "Claims1"
+      },
+      {
+        "d": false,
+        "name": "Claims2"
+      },
+      {
+        "d": false,
+        "name": "Types"
+      },
+      {
+        "d": false,
+        "name": "policy_id"
+      },
+      {
+        "d": false,
+        "name": "client_age_lag"
+      },
+      {
+        "d": true,
+        "name": "client_age_delta"
+      },
+      {
+        "d": false,
+        "name": "year_lead"
+      },
+      {
+        "d": false,
+        "name": "year_lag"
+      },
+      {
+        "d": true,
+        "name": "year_gap"
+      },
+      {
+        "d": false,
+        "name": "motor_vehicle_age_lag"
+      },
+      {
+        "d": true,
+        "name": "vehicle_age_delta"
+      },
+      {
+        "d": false,
+        "name": "motor_vehicle_power_lag"
+      },
+      {
+        "d": true,
+        "name": "vehicle_power_delta"
+      },
+      {
+        "d": false,
+        "name": "motor_second_driver_lag"
+      },
+      {
+        "d": true,
+        "name": "second_driver_delta"
+      },
+      {
+        "d": true,
+        "name": "Retention_lag"
+      },
+      {
+        "d": false,
+        "name": "observed_tenure"
+      }
+    ]
   },
   "explorationSampling": {
-    "_refreshTrigger": 0,
+    "_refreshTrigger": 1796396542453,
     "selection": {
       "latestPartitionsN": 1,
-      "maxRecords": 10000,
+      "maxRecords": 1000000,
       "maxRecordsForDisplay": -1,
       "ordering": {
         "rules": [],
@@ -30,8 +168,72 @@
   "explorationFilters": [],
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "year - year_lag",
+        "column": "year_gap",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "client_age-client_age_lag",
+        "column": "client_age_delta",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "motor_vehicle_age-motor_vehicle_age_lag",
+        "column": "vehicle_age_delta",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "motor_vehicle_power-motor_vehicle_power_lag",
+        "column": "vehicle_power_delta",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "motor_second_driver-motor_second_driver_lag",
+        "column": "second_driver_delta",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -68,7 +270,42 @@
     }
   },
   "flagNumericValues": true,
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "Types": 100,
+    "gender": 100,
+    "policy_id": 100,
+    "year": 100,
+    "client_age_delta": 135,
+    "observed_tenure": 128,
+    "Retention": 100,
+    "motor_vehicle_age_lag": 173,
+    "vehicle_age_delta": 143,
+    "motor_payment_method": 165,
+    "Insuredcapital_content_re": 225,
+    "num_policiesC": 113,
+    "Client_Seniority": 162,
+    "NClaims1": 100,
+    "NClaims2": 100,
+    "client_age_lag": 120,
+    "appartment": 100,
+    "motor_second_driver_lag": 188,
+    "motor_second_driver": 158,
+    "year_gap": 100,
+    "motor_vehicle_age": 143,
+    "year_lag": 100,
+    "Claims2": 134,
+    "second_driver_delta": 158,
+    "Claims1": 134,
+    "client_age": 100,
+    "motor_vehicle_power_lag": 188,
+    "home_payment_method": 158,
+    "metro_code": 100,
+    "motor_vehicle_power": 158,
+    "Insuredcapital_continent_re": 239,
+    "Retention_lag": 113,
+    "vehicle_power_delta": 158,
+    "year_lead": 100
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
