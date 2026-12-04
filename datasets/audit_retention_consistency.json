@@ -95,6 +95,8 @@
   "schema": {
     "columns": [
       {"name":"year","type":"bigint"},
+      {"name":"has_next_observation","type":"bigint"},
+      {"name":"Retention","type":"bigint"},
       {"name":"count","type":"bigint"}
     ],
     "userModified": true
