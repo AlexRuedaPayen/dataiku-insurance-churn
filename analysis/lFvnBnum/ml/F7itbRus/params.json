@@ -4782,7 +4782,7 @@
         "fpGain": -0.3,
         "fnGain": 0.0
       },
-      "liftPoint": 0.4,
+      "liftPoint": 0.2,
       "netUpliftPoint": 0.5,
       "causalWeighting": "NO_WEIGHTING"
     },
