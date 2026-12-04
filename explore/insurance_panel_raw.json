@@ -2,11 +2,175 @@
   "script": {
     "steps": [],
     "maxProcessedMemTableBytes": -1,
+    "fullSampleStatistics": {
+      "engineConfig": {
+        "padRunsWithMetrics": false,
+        "hive": {
+          "active": true,
+          "extraConf": []
+        },
+        "basic": {},
+        "dss": {
+          "active": true,
+          "selection": {
+            "useMemTable": false,
+            "filter": {
+              "distinct": false,
+              "enabled": false
+            },
+            "partitionSelectionMethod": "ALL",
+            "latestPartitionsN": 1,
+            "ordering": {
+              "enabled": false,
+              "rules": []
+            },
+            "samplingMethod": "FULL",
+            "maxRecords": -1,
+            "targetRatio": 0.02,
+            "ascending": true,
+            "withinFirstN": -1,
+            "maxReadUncompressedBytes": -1
+          }
+        },
+        "sql": {
+          "active": true
+        },
+        "impala": {
+          "active": true
+        },
+        "spark": {
+          "active": true,
+          "extraConf": []
+        },
+        "python": {}
+      },
+      "basic": true,
+      "countDistinct": true,
+      "advanced": true,
+      "percentile": false,
+      "validity": false,
+      "updateOnAnalyzeBoxOpen": false,
+      "computeCostFreeMetrics": false,
+      "numberTopValues": 10
+    },
     "columnsSelection": {
-      "mode": "ALL"
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "col_0",
+          "d": true
+        },
+        {
+          "name": "gender",
+          "d": true
+        },
+        {
+          "name": "Age_client",
+          "d": true
+        },
+        {
+          "name": "year",
+          "d": true
+        },
+        {
+          "name": "age_of_car_M",
+          "d": true
+        },
+        {
+          "name": "Car_power_M",
+          "d": true
+        },
+        {
+          "name": "Car_2ndDriver_M",
+          "d": true
+        },
+        {
+          "name": "num_policiesC",
+          "d": true
+        },
+        {
+          "name": "metro_code",
+          "d": true
+        },
+        {
+          "name": "Policy_PaymentMethodA",
+          "d": true
+        },
+        {
+          "name": "Policy_PaymentMethodH",
+          "d": true
+        },
+        {
+          "name": "Insuredcapital_content_re",
+          "d": true
+        },
+        {
+          "name": "Insuredcapital_continent_re",
+          "d": true
+        },
+        {
+          "name": "appartment",
+          "d": true
+        },
+        {
+          "name": "Client_Seniority",
+          "d": true
+        },
+        {
+          "name": "Retention",
+          "d": true
+        },
+        {
+          "name": "NClaims1",
+          "d": true
+        },
+        {
+          "name": "NClaims2",
+          "d": true
+        },
+        {
+          "name": "Claims1",
+          "d": true
+        },
+        {
+          "name": "Claims2",
+          "d": true
+        },
+        {
+          "name": "Types",
+          "d": true
+        },
+        {
+          "name": "PolID",
+          "d": true
+        }
+      ]
     },
     "columnOrder": [],
-    "columnWidthsByName": {},
+    "columnWidthsByName": {
+      "col_0": 100,
+      "gender": 100,
+      "Age_client": 100,
+      "year": 100,
+      "age_of_car_M": 105,
+      "Car_power_M": 134,
+      "Car_2ndDriver_M": 128,
+      "num_policiesC": 113,
+      "metro_code": 100,
+      "Policy_PaymentMethodA": 173,
+      "Policy_PaymentMethodH": 173,
+      "Insuredcapital_content_re": 225,
+      "Insuredcapital_continent_re": 239,
+      "appartment": 100,
+      "Client_Seniority": 162,
+      "Retention": 100,
+      "NClaims1": 100,
+      "NClaims2": 100,
+      "Claims1": 134,
+      "Claims2": 134,
+      "Types": 100,
+      "PolID": 100
+    },
     "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
@@ -65,7 +229,9 @@
       "autoRefreshSample": false,
       "_refreshTrigger": 0
     },
-    "exploreUIParams": {},
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
     "globalSearchQuery": "",
     "explorationFilters": [],
     "previewMode": "ALL_ROWS"
@@ -348,6 +514,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
