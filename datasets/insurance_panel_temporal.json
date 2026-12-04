@@ -114,7 +114,15 @@
       {"name":"Claims1","type":"double"},
       {"name":"Claims2","type":"double"},
       {"name":"Types","type":"bigint"},
-      {"name":"policy_id","type":"string","meaning":"Text"}
+      {"name":"policy_id","type":"string","meaning":"Text"},
+      {"name":"client_age_lag","type":"bigint"},
+      {"name":"year_lead","type":"bigint"},
+      {"name":"year_lag","type":"bigint"},
+      {"name":"motor_vehicle_age_lag","type":"bigint"},
+      {"name":"motor_vehicle_power_lag","type":"double"},
+      {"name":"motor_second_driver_lag","type":"bigint"},
+      {"name":"Retention_lag","type":"bigint"},
+      {"name":"observed_tenure","type":"bigint"}
     ],
     "userModified": true
   },
