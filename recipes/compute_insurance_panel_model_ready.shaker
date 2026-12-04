@@ -60,10 +60,6 @@
       },
       {
         "d": true,
-        "name": "Retention"
-      },
-      {
-        "d": true,
         "name": "churn"
       },
       {
@@ -100,10 +96,6 @@
       },
       {
         "d": true,
-        "name": "year_lead"
-      },
-      {
-        "d": true,
         "name": "year_lag"
       },
       {
@@ -133,10 +125,6 @@
       {
         "d": true,
         "name": "second_driver_delta"
-      },
-      {
-        "d": true,
-        "name": "Retention_lag"
       },
       {
         "d": true,
@@ -178,7 +166,7 @@
   },
   "steps": [
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "CreateColumnWithGREL",
@@ -186,6 +174,22 @@
         "expression": "1- Retention",
         "column": "churn",
         "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "Retention",
+          "year_lead",
+          "Retention_lag"
+        ],
+        "keep": false,
+        "appliesTo": "COLUMNS"
       },
       "alwaysShowComment": false
     }
