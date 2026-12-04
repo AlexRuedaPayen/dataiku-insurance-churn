@@ -95,6 +95,7 @@
   "schema": {
     "columns": [
       {"name":"PolID","type":"string"},
+      {"name":"year","type":"string"},
       {"name":"count","type":"bigint"}
     ],
     "userModified": true
