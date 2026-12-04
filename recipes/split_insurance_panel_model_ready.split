@@ -106,7 +106,7 @@
               "$showList": false,
               "num": 3,
               "items": [],
-              "operator": "\u003e\u003d [number]"
+              "operator": "\u003c\u003d [number]"
             }
           ]
         },
