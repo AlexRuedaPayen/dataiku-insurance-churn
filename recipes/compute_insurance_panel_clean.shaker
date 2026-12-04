@@ -1,12 +1,98 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "gender"
+      },
+      {
+        "d": true,
+        "name": "client_age"
+      },
+      {
+        "d": true,
+        "name": "year"
+      },
+      {
+        "d": true,
+        "name": "motor_vehicle_age"
+      },
+      {
+        "d": true,
+        "name": "motor_vehicle_power"
+      },
+      {
+        "d": true,
+        "name": "motor_second_driver"
+      },
+      {
+        "d": true,
+        "name": "num_policiesC"
+      },
+      {
+        "d": true,
+        "name": "metro_code"
+      },
+      {
+        "d": true,
+        "name": "motor_payment_method"
+      },
+      {
+        "d": true,
+        "name": "home_payment_method"
+      },
+      {
+        "d": true,
+        "name": "Insuredcapital_content_re"
+      },
+      {
+        "d": true,
+        "name": "Insuredcapital_continent_re"
+      },
+      {
+        "d": true,
+        "name": "appartment"
+      },
+      {
+        "d": true,
+        "name": "Client_Seniority"
+      },
+      {
+        "d": true,
+        "name": "Retention"
+      },
+      {
+        "d": true,
+        "name": "NClaims1"
+      },
+      {
+        "d": true,
+        "name": "NClaims2"
+      },
+      {
+        "d": true,
+        "name": "Claims1"
+      },
+      {
+        "d": true,
+        "name": "Claims2"
+      },
+      {
+        "d": true,
+        "name": "Types"
+      },
+      {
+        "d": true,
+        "name": "policy_id"
+      }
+    ]
   },
   "explorationSampling": {
-    "_refreshTrigger": 0,
+    "_refreshTrigger": 1796347329596,
     "selection": {
       "latestPartitionsN": 1,
-      "maxRecords": 10000,
+      "maxRecords": 200000,
       "maxRecordsForDisplay": -1,
       "ordering": {
         "rules": [],
@@ -30,8 +116,65 @@
   "explorationFilters": [],
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "col_0"
+        ],
+        "keep": false,
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "PolID",
+            "to": "policy_id"
+          },
+          {
+            "from": "Age_client",
+            "to": "client_age"
+          },
+          {
+            "from": "Car_power_M",
+            "to": "motor_vehicle_power"
+          },
+          {
+            "from": "Car_2ndDriver_M",
+            "to": "motor_second_driver"
+          },
+          {
+            "from": "age_of_car_M",
+            "to": "motor_vehicle_age"
+          },
+          {
+            "from": "Policy_PaymentMethodA",
+            "to": "motor_payment_method"
+          },
+          {
+            "from": "Policy_PaymentMethodH",
+            "to": "home_payment_method"
+          }
+        ]
+      },
+      "alwaysShowComment": false
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -59,7 +202,38 @@
   },
   "analysisColumnData": {},
   "flagNumericValues": true,
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "Types": 100,
+    "gender": 100,
+    "policy_id": 100,
+    "year": 100,
+    "Retention": 100,
+    "Car_power_M": 134,
+    "Car_2ndDriver_M": 128,
+    "PolID": 100,
+    "motor_payment_method": 165,
+    "col_0": 100,
+    "Insuredcapital_content_re": 225,
+    "num_policiesC": 113,
+    "Client_Seniority": 162,
+    "NClaims1": 100,
+    "NClaims2": 100,
+    "PolicyID": 100,
+    "appartment": 100,
+    "Age_client": 100,
+    "motor_second_driver": 158,
+    "Policy_PaymentMethodA": 173,
+    "motor_vehicle_age": 143,
+    "Claims2": 134,
+    "Policy_PaymentMethodH": 173,
+    "Claims1": 134,
+    "client_age": 100,
+    "home_payment_method": 158,
+    "metro_code": 100,
+    "age_of_car_M": 105,
+    "motor_vehicle_power": 158,
+    "Insuredcapital_continent_re": 239
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
