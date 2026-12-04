@@ -178,7 +178,27 @@
   },
   "metricsChecks": {
     "monitor": false,
-    "checks": [],
+    "checks": [
+      {
+        "type": "ValuesInRangeRule",
+        "columns": [
+          "count"
+        ],
+        "minimum": 1.0,
+        "minimumEnabled": false,
+        "maximum": 1.0,
+        "maximumEnabled": true,
+        "softMinimum": 1.0,
+        "softMinimumEnabled": false,
+        "softMaximum": 1.0,
+        "softMaximumEnabled": false,
+        "id": "vzv1GT8j",
+        "displayName": "All values of count are within range",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "checks": []
     }
