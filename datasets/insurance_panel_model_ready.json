@@ -108,7 +108,6 @@
       {"name":"Insuredcapital_continent_re","type":"double"},
       {"name":"appartment","type":"bigint"},
       {"name":"Client_Seniority","type":"double"},
-      {"name":"Retention","type":"bigint"},
       {"name":"churn","type":"bigint"},
       {"name":"NClaims1","type":"bigint"},
       {"name":"NClaims2","type":"bigint"},
@@ -118,7 +117,6 @@
       {"name":"policy_id","type":"string","meaning":"Text"},
       {"name":"client_age_lag","type":"bigint"},
       {"name":"client_age_delta","type":"bigint"},
-      {"name":"year_lead","type":"bigint"},
       {"name":"year_lag","type":"bigint"},
       {"name":"year_gap","type":"bigint"},
       {"name":"motor_vehicle_age_lag","type":"bigint"},
@@ -127,7 +125,6 @@
       {"name":"vehicle_power_delta","type":"double"},
       {"name":"motor_second_driver_lag","type":"bigint"},
       {"name":"second_driver_delta","type":"bigint"},
-      {"name":"Retention_lag","type":"bigint"},
       {"name":"observed_tenure","type":"bigint"}
     ],
     "userModified": true
