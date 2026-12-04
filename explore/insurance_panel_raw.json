@@ -48,7 +48,7 @@
       "countDistinct": true,
       "advanced": false,
       "percentile": false,
-      "validity": false,
+      "validity": true,
       "updateOnAnalyzeBoxOpen": false,
       "computeCostFreeMetrics": false,
       "numberTopValues": 10
