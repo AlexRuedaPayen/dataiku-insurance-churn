@@ -94,17 +94,16 @@
   },
   "schema": {
     "columns": [
-      {"name":"col_0","type":"bigint"},
       {"name":"gender","type":"bigint"},
-      {"name":"Age_client","type":"bigint"},
+      {"name":"client_age","type":"bigint"},
       {"name":"year","type":"bigint"},
-      {"name":"age_of_car_M","type":"bigint"},
-      {"name":"Car_power_M","type":"double"},
-      {"name":"Car_2ndDriver_M","type":"bigint"},
+      {"name":"motor_vehicle_age","type":"bigint"},
+      {"name":"motor_vehicle_power","type":"double"},
+      {"name":"motor_second_driver","type":"bigint"},
       {"name":"num_policiesC","type":"bigint"},
-      {"name":"metro_code","type":"bigint"},
-      {"name":"Policy_PaymentMethodA","type":"bigint"},
-      {"name":"Policy_PaymentMethodH","type":"bigint"},
+      {"name":"metro_code","type":"bigint","meaning":"Text"},
+      {"name":"motor_payment_method","type":"bigint"},
+      {"name":"home_payment_method","type":"bigint"},
       {"name":"Insuredcapital_content_re","type":"double"},
       {"name":"Insuredcapital_continent_re","type":"double"},
       {"name":"appartment","type":"bigint"},
@@ -115,7 +114,7 @@
       {"name":"Claims1","type":"double"},
       {"name":"Claims2","type":"double"},
       {"name":"Types","type":"bigint"},
-      {"name":"PolID","type":"bigint"}
+      {"name":"policy_id","type":"string","meaning":"Text"}
     ],
     "userModified": true
   },
