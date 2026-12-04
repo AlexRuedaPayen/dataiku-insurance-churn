@@ -3,14 +3,14 @@
   "centileSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
-  "defaultOutputIndex": 1,
   "preFilter": {
     "distinct": false,
     "enabled": false
   },
+  "defaultOutputIndex": -1,
   "seed": 1337,
   "randomColumns": [],
   "centileOrders": [],
@@ -18,22 +18,24 @@
   "randomSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "randomColumnsSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "computedColumns": [],
   "writeComputedColumnsInOutput": false,
+  "mode": "FILTERS",
   "centileTDigest": false,
   "valueSplits": [
     {
       "outputIndex": 0,
-      "caseSensitive": false
+      "caseSensitive": false,
+      "value": ""
     }
   ],
   "rangeSplits": [
@@ -95,12 +97,473 @@
       "filter": {
         "uiData": {
           "mode": "\u0026\u0026",
-          "conditions": []
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "rules",
+          "conditions": [
+            {
+              "input": "year",
+              "col": "client_age",
+              "$showList": false,
+              "num": 3,
+              "items": [],
+              "operator": "\u003e\u003d [number]"
+            }
+          ]
+        },
+        "$status": {
+          "schema": {
+            "columns": [
+              {
+                "name": "gender",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age",
+                "type": "bigint"
+              },
+              {
+                "name": "year",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver",
+                "type": "bigint"
+              },
+              {
+                "name": "num_policiesC",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "metro_code",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "home_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "Insuredcapital_content_re",
+                "type": "double"
+              },
+              {
+                "name": "Insuredcapital_continent_re",
+                "type": "double"
+              },
+              {
+                "name": "appartment",
+                "type": "bigint"
+              },
+              {
+                "name": "Client_Seniority",
+                "type": "double"
+              },
+              {
+                "name": "churn",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims1",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims2",
+                "type": "bigint"
+              },
+              {
+                "name": "Claims1",
+                "type": "double"
+              },
+              {
+                "name": "Claims2",
+                "type": "double"
+              },
+              {
+                "name": "Types",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "policy_id",
+                "type": "string"
+              },
+              {
+                "name": "client_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "year_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "year_gap",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "vehicle_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power_lag",
+                "type": "double"
+              },
+              {
+                "name": "vehicle_power_delta",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "second_driver_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "observed_tenure",
+                "type": "bigint"
+              }
+            ]
+          }
         },
         "distinct": false,
         "enabled": true
       },
       "outputIndex": 0
+    },
+    {
+      "filter": {
+        "uiData": {
+          "mode": "\u0026\u0026",
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "rules",
+          "conditions": [
+            {
+              "input": "year",
+              "col": "client_age",
+              "$showList": false,
+              "num": 4,
+              "items": [],
+              "operator": "\u003d\u003d [number]"
+            }
+          ]
+        },
+        "$status": {
+          "schema": {
+            "columns": [
+              {
+                "name": "gender",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age",
+                "type": "bigint"
+              },
+              {
+                "name": "year",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver",
+                "type": "bigint"
+              },
+              {
+                "name": "num_policiesC",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "metro_code",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "home_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "Insuredcapital_content_re",
+                "type": "double"
+              },
+              {
+                "name": "Insuredcapital_continent_re",
+                "type": "double"
+              },
+              {
+                "name": "appartment",
+                "type": "bigint"
+              },
+              {
+                "name": "Client_Seniority",
+                "type": "double"
+              },
+              {
+                "name": "churn",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims1",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims2",
+                "type": "bigint"
+              },
+              {
+                "name": "Claims1",
+                "type": "double"
+              },
+              {
+                "name": "Claims2",
+                "type": "double"
+              },
+              {
+                "name": "Types",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "policy_id",
+                "type": "string"
+              },
+              {
+                "name": "client_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "year_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "year_gap",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "vehicle_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power_lag",
+                "type": "double"
+              },
+              {
+                "name": "vehicle_power_delta",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "second_driver_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "observed_tenure",
+                "type": "bigint"
+              }
+            ]
+          }
+        },
+        "enabled": true
+      },
+      "outputIndex": 1
+    },
+    {
+      "filter": {
+        "uiData": {
+          "mode": "\u0026\u0026",
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "rules",
+          "conditions": [
+            {
+              "input": "year",
+              "col": "client_age",
+              "$showList": false,
+              "num": 5,
+              "items": [],
+              "operator": "\u003d\u003d [number]"
+            }
+          ]
+        },
+        "$status": {
+          "schema": {
+            "columns": [
+              {
+                "name": "gender",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age",
+                "type": "bigint"
+              },
+              {
+                "name": "year",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver",
+                "type": "bigint"
+              },
+              {
+                "name": "num_policiesC",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "metro_code",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "home_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "Insuredcapital_content_re",
+                "type": "double"
+              },
+              {
+                "name": "Insuredcapital_continent_re",
+                "type": "double"
+              },
+              {
+                "name": "appartment",
+                "type": "bigint"
+              },
+              {
+                "name": "Client_Seniority",
+                "type": "double"
+              },
+              {
+                "name": "churn",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims1",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims2",
+                "type": "bigint"
+              },
+              {
+                "name": "Claims1",
+                "type": "double"
+              },
+              {
+                "name": "Claims2",
+                "type": "double"
+              },
+              {
+                "name": "Types",
+                "type": "bigint"
+              },
+              {
+                "meaning": "Text",
+                "name": "policy_id",
+                "type": "string"
+              },
+              {
+                "name": "client_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "year_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "year_gap",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "vehicle_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power_lag",
+                "type": "double"
+              },
+              {
+                "name": "vehicle_power_delta",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "second_driver_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "observed_tenure",
+                "type": "bigint"
+              }
+            ]
+          }
+        },
+        "enabled": true
+      },
+      "outputIndex": 2
     }
   ]
 }
