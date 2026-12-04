@@ -46,7 +46,7 @@
       },
       "basic": true,
       "countDistinct": true,
-      "advanced": true,
+      "advanced": false,
       "percentile": false,
       "validity": false,
       "updateOnAnalyzeBoxOpen": false,
