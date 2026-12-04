@@ -1,0 +1,245 @@
+{
+  "script": {
+    "steps": [],
+    "maxProcessedMemTableBytes": -1,
+    "columnsSelection": {
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "gender",
+          "d": true
+        },
+        {
+          "name": "client_age",
+          "d": true
+        },
+        {
+          "name": "year",
+          "d": true
+        },
+        {
+          "name": "motor_vehicle_age",
+          "d": true
+        },
+        {
+          "name": "motor_vehicle_power",
+          "d": true
+        },
+        {
+          "name": "motor_second_driver",
+          "d": true
+        },
+        {
+          "name": "num_policiesC",
+          "d": true
+        },
+        {
+          "name": "metro_code",
+          "d": true
+        },
+        {
+          "name": "motor_payment_method",
+          "d": true
+        },
+        {
+          "name": "home_payment_method",
+          "d": true
+        },
+        {
+          "name": "Insuredcapital_content_re",
+          "d": true
+        },
+        {
+          "name": "Insuredcapital_continent_re",
+          "d": true
+        },
+        {
+          "name": "appartment",
+          "d": true
+        },
+        {
+          "name": "Client_Seniority",
+          "d": true
+        },
+        {
+          "name": "churn",
+          "d": true
+        },
+        {
+          "name": "NClaims1",
+          "d": true
+        },
+        {
+          "name": "NClaims2",
+          "d": true
+        },
+        {
+          "name": "Claims1",
+          "d": true
+        },
+        {
+          "name": "Claims2",
+          "d": true
+        },
+        {
+          "name": "Types",
+          "d": true
+        },
+        {
+          "name": "policy_id",
+          "d": true
+        },
+        {
+          "name": "client_age_lag",
+          "d": true
+        },
+        {
+          "name": "client_age_delta",
+          "d": true
+        },
+        {
+          "name": "year_lag",
+          "d": true
+        },
+        {
+          "name": "year_gap",
+          "d": true
+        },
+        {
+          "name": "motor_vehicle_age_lag",
+          "d": true
+        },
+        {
+          "name": "vehicle_age_delta",
+          "d": true
+        },
+        {
+          "name": "motor_vehicle_power_lag",
+          "d": true
+        },
+        {
+          "name": "vehicle_power_delta",
+          "d": true
+        },
+        {
+          "name": "motor_second_driver_lag",
+          "d": true
+        },
+        {
+          "name": "second_driver_delta",
+          "d": true
+        },
+        {
+          "name": "observed_tenure",
+          "d": true
+        }
+      ]
+    },
+    "columnOrder": [],
+    "columnWidthsByName": {
+      "gender": 100,
+      "client_age": 120,
+      "year": 100,
+      "motor_vehicle_age": 169,
+      "motor_vehicle_power": 183,
+      "motor_second_driver": 183,
+      "num_policiesC": 141,
+      "metro_code": 120,
+      "motor_payment_method": 190,
+      "home_payment_method": 183,
+      "Insuredcapital_content_re": 225,
+      "Insuredcapital_continent_re": 239,
+      "appartment": 120,
+      "Client_Seniority": 162,
+      "churn": 100,
+      "NClaims1": 106,
+      "NClaims2": 106,
+      "Claims1": 100,
+      "Claims2": 100,
+      "Types": 100,
+      "policy_id": 113,
+      "client_age_lag": 148,
+      "client_age_delta": 162,
+      "year_lag": 106,
+      "year_gap": 106,
+      "motor_vehicle_age_lag": 197,
+      "vehicle_age_delta": 169,
+      "motor_vehicle_power_lag": 211,
+      "vehicle_power_delta": 183,
+      "motor_second_driver_lag": 211,
+      "second_driver_delta": 183,
+      "observed_tenure": 155
+    },
+    "columnUseScientificNotationByName": {},
+    "coloring": {
+      "scheme": "MEANING_AND_STATUS",
+      "individualColumns": [],
+      "individualColumnsRules": [],
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
+    },
+    "sorting": [],
+    "analysisColumnData": {},
+    "explorationSampling": {
+      "selection": {
+        "maxRecordsForDisplay": -1,
+        "maxStoredBytes": 104857600,
+        "timeout": -1,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "maxRecords": 100000,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 1796402404569
+    },
+    "vizSampling": {
+      "selection": {
+        "useMemTable": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "FULL",
+        "maxRecords": -1,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
+    "globalSearchQuery": "",
+    "explorationFilters": [],
+    "previewMode": "ALL_ROWS"
+  },
+  "charts": [],
+  "interactiveSearch": {
+    "savedQueries": []
+  },
+  "customMeasures": [],
+  "reusableDimensions": [],
+  "hierarchies": []
+}
