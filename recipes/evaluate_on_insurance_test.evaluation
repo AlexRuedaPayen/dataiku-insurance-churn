@@ -7,12 +7,12 @@
   "modelVersionId": "",
   "filterInputColumns": false,
   "customMetrics": [],
-  "assignmentThreshold": 0.0,
+  "assignmentThreshold": 0,
   "keptInputColumns": [],
   "savedModelType": "DSS_MANAGED",
   "treatDataDriftColumnHandling": false,
   "predictionType": "BINARY_CLASSIFICATION",
-  "treatmentRatio": 0.0,
+  "treatmentRatio": 0,
   "individualExplanationParams": {
     "drawInScoredSet": false,
     "subChunkSize": 5000,
@@ -20,7 +20,7 @@
     "shapleyBackgroundSize": 100,
     "nbExplanations": 3
   },
-  "forcedClassifierThreshold": 0.0,
+  "forcedClassifierThreshold": 0,
   "sparkParams": {
     "pipelineAllowMerge": true,
     "sparkPreparedDFStorageLevel": "MEMORY_AND_DISK",
@@ -34,7 +34,21 @@
     "sparkUseGlobalMetastore": false
   },
   "computePerTimeseriesMetrics": false,
-  "labels": [],
+  "labels": [
+    {
+      "value": "v5",
+      "key": "model_version"
+    },
+    {
+      "value": "out_of_time",
+      "key": "evaluation_type"
+    },
+    {
+      "value": "final_test",
+      "key": "dataset_role"
+    }
+  ],
+  "evaluationId": "v5_out_of_time_test",
   "selection": {
     "useMemTable": false,
     "filter": {
@@ -58,6 +72,7 @@
   "computeAssertions": false,
   "outputModelMetadata": false,
   "evaluationDatasetTypeDetected": "CLASSIC",
+  "name": "V5 — Final Out-of-Time Evaluation",
   "skipScoring": false,
   "metrics": [
     "precision",
