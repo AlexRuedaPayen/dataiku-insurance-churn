@@ -1,0 +1,74 @@
+{
+  "type": "prediction_training",
+  "neverRecomputeExistingPartitions": false,
+  "params": {
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "customMeta": {
+    "kv": {}
+  },
+  "redispatchPartitioning": false,
+  "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
+  "variables": {},
+  "dkuProperties": [],
+  "inputs": {
+    "test": {
+      "items": [
+        {
+          "ref": "insurance_validation",
+          "deps": []
+        }
+      ]
+    },
+    "main": {
+      "items": [
+        {
+          "ref": "insurance_train",
+          "deps": []
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "main": {
+      "items": [
+        {
+          "ref": "8rXo3AQX",
+          "appendMode": false
+        }
+      ]
+    }
+  },
+  "labels": [
+    {
+      "secret": false,
+      "key": "insurance-chrun",
+      "value": ""
+    },
+    {
+      "secret": false,
+      "key": "temporal-validation",
+      "value": ""
+    },
+    {
+      "secret": false,
+      "key": "baseline-v1",
+      "value": ""
+    }
+  ],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "alexruedapayen@gmail.com"
+    },
+    "lastModifiedOn": 1796580080737
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
