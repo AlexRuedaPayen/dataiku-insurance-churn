@@ -2,7 +2,7 @@
   "taskType": "PREDICTION",
   "predictionType": "BINARY_CLASSIFICATION",
   "weight": {
-    "weightMethod": "CLASS_WEIGHT"
+    "weightMethod": "NO_WEIGHTING"
   },
   "time": {
     "enabled": true,
