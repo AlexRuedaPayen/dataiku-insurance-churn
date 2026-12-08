@@ -108,7 +108,6 @@
       {"name":"Insuredcapital_continent_re","type":"double"},
       {"name":"appartment","type":"bigint"},
       {"name":"Client_Seniority","type":"double"},
-      {"name":"churn","type":"bigint"},
       {"name":"NClaims1","type":"bigint"},
       {"name":"NClaims2","type":"bigint"},
       {"name":"Claims1","type":"double"},
