@@ -471,7 +471,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "Jnu439Sw",
-        "displayName": "All values of num_policiesC are within range",
+        "displayName": "Polciy count validity",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
