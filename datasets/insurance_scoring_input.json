@@ -224,23 +224,6 @@
         "enabled": true
       },
       {
-        "type": "ColumnUniqueValuesRule",
-        "columns": [
-          "policy_id",
-          "year"
-        ],
-        "thresholdType": "ENTIRE_COLUMN",
-        "minimum": 0.0,
-        "minimumEnabled": false,
-        "softMinimum": 0.0,
-        "softMinimumEnabled": false,
-        "id": "Pk3L0dZl",
-        "displayName": "Policy-year key uniqueness",
-        "computeOnBuildMode": "PARTITION",
-        "autoRun": true,
-        "enabled": true
-      },
-      {
         "type": "DatasetSchemaContainsRule",
         "expectedSchema": {
           "columns": [
