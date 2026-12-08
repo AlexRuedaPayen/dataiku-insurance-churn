@@ -367,9 +367,9 @@
         "columns": [
           "year"
         ],
-        "minimum": 5.0,
+        "minimum": 18.0,
         "minimumEnabled": true,
-        "maximum": 5.0,
+        "maximum": 120.0,
         "maximumEnabled": true,
         "softMinimum": 0.0,
         "softMinimumEnabled": false,
