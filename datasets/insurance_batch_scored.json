@@ -213,7 +213,24 @@
   },
   "metricsChecks": {
     "monitor": false,
-    "checks": [],
+    "checks": [
+      {
+        "type": "RecordCountInRangeRule",
+        "minimum": 13284.0,
+        "minimumEnabled": true,
+        "maximum": 13284.0,
+        "maximumEnabled": true,
+        "softMinimum": 0.0,
+        "softMinimumEnabled": false,
+        "softMaximum": 0.0,
+        "softMaximumEnabled": false,
+        "id": "FJUiEmUB",
+        "displayName": "Record count is between 13284 and 13284",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "checks": []
     }
