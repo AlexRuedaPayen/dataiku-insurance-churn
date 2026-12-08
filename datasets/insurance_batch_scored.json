@@ -300,6 +300,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "\nimport dataiku\n\ndef process(last_values, dataset, partition_id):\n    keys \u003d [\"policy_id\", \"year\"]\n\n    # Read input and output business keys\n    source \u003d dataiku.Dataset(\"insurance_scoring_input\")\n    df_input \u003d source.get_dataframe(columns\u003dkeys)\n    df_output \u003d dataset.get_dataframe(columns\u003dkeys)\n\n    # Check empty datasets\n    if df_input.empty or df_output.empty:\n        return \"ERROR\", \"Empty input or output dataset\"\n\n    # Check missing keys\n    for name, df in [(\"Input\", df_input), (\"Output\", df_output)]:\n        if df[keys].isna().any().any():\n            return \"ERROR\", f\"{name}: missing business keys\"\n\n        n_duplicates \u003d int(df.duplicated(subset\u003dkeys).sum())\n\n        if n_duplicates \u003e 0:\n            return \"ERROR\", (\n                f\"{name}: {n_duplicates} duplicate business keys\"\n            )\n\n    # Compare composite key sets\n    input_keys \u003d set(df_input.itertuples(index\u003dFalse, name\u003dNone))\n    output_keys \u003d set(df_output.itertuples(index\u003dFalse, name\u003dNone))\n\n    missing \u003d input_keys - output_keys\n    unexpected \u003d output_keys - input_keys\n\n    if missing or unexpected:\n        return \"ERROR\", (\n            f\"Missing keys: {len(missing)}; \"\n            f\"Unexpected keys: {len(unexpected)}\"\n        )\n\n    return \"OK\", (\n        f\"All {len(input_keys)} business keys preserved. \"\n        \"No missing, unexpected or duplicate keys.\"\n    )\n",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "U4fVNViE",
+        "displayName": "Key preservation",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
