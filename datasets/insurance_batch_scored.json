@@ -283,6 +283,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "\ndef process(last_values, dataset, partition_id):\n    threshold \u003d 0.20\n\n    df \u003d dataset.get_dataframe(\n        columns\u003d[\"proba_1\", \"prediction\"]\n    )\n\n    if df.empty:\n        return \"ERROR\", \"Empty scoring dataset\"\n\n    # Compute expected predictions\n    expected \u003d (df[\"proba_1\"] \u003e\u003d threshold).astype(int)\n\n    # Convert actual predictions to numeric values\n    actual \u003d df[\"prediction\"].astype(str)\n\n    # Identify inconsistent predictions\n    invalid \u003d (\n        df[\"proba_1\"].isna()\n        | (actual !\u003d expected.astype(str))\n    )\n\n    n_invalid \u003d int(invalid.sum())\n    n_total \u003d len(df)\n\n    if n_invalid \u003e 0:\n        return \"ERROR\", (\n            f\"{n_invalid}/{n_total} inconsistent predictions \"\n            f\"at threshold {threshold}\"\n        )\n\n    return \"OK\", (\n        f\"All {n_total} predictions are consistent \"\n        f\"with threshold {threshold}\"\n    )\n",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "0ByMJvdQ",
+        "displayName": "Python code",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
