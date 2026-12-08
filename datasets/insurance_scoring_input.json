@@ -534,6 +534,39 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "ColumnNotEmptyRule",
+        "columns": [
+          "Claims2",
+          "client_age",
+          "motor_vehicle_age",
+          "motor_vehicle_power",
+          "motor_second_driver",
+          "num_policiesC",
+          "metro_code",
+          "motor_payment_method",
+          "home_payment_method",
+          "Insuredcapital_content_re",
+          "Insuredcapital_continent_re",
+          "appartment",
+          "Client_Seniority",
+          "NClaims1",
+          "NClaims2",
+          "Claims1",
+          "Types",
+          "observed_tenure"
+        ],
+        "thresholdType": "MAX_PERCENTAGE_EMPTY",
+        "maximum": 0.0,
+        "maximumEnabled": false,
+        "softMaximum": 5.0,
+        "softMaximumEnabled": true,
+        "id": "zwMRDoy4",
+        "displayName": "Feature missingness monitoring",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": false,
+        "enabled": true
       }
     ],
     "displayedState": {
