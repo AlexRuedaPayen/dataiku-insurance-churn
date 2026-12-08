@@ -452,7 +452,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "dqqthI4a",
-        "displayName": "All values of Client_Seniority are within range",
+        "displayName": "Client seniorty validity",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
