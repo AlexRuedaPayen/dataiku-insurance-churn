@@ -296,7 +296,7 @@
           "label": ""
         },
         "id": "0ByMJvdQ",
-        "displayName": "Python code",
+        "displayName": "Prediction consistency",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
