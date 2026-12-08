@@ -279,7 +279,7 @@
           "label": ""
         },
         "id": "W9fD65Ln",
-        "displayName": "Python code",
+        "displayName": "Probability consistency",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
