@@ -380,6 +380,25 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "ValuesInRangeRule",
+        "columns": [
+          "client_age"
+        ],
+        "minimum": 18.0,
+        "minimumEnabled": true,
+        "maximum": 120.0,
+        "maximumEnabled": true,
+        "softMinimum": 0.0,
+        "softMinimumEnabled": false,
+        "softMaximum": 90.0,
+        "softMaximumEnabled": true,
+        "id": "06sQbwPt",
+        "displayName": "All values of client_age are within range",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
