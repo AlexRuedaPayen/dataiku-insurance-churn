@@ -218,7 +218,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "5fHJqdPN",
-        "displayName": "Record count is between 13284 and 13284",
+        "displayName": "Scoring population completeness",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
