@@ -414,7 +414,7 @@
         "softMaximum": 30.0,
         "softMaximumEnabled": true,
         "id": "BASBHkcY",
-        "displayName": "All values of motor_vehicle_age are within range",
+        "displayName": "Vehicle age validity",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
