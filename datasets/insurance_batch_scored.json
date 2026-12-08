@@ -225,7 +225,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "FJUiEmUB",
-        "displayName": "Record count is between 13284 and 13284",
+        "displayName": "Scored population completeness",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
