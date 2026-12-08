@@ -222,6 +222,145 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "DatasetSchemaContainsRule",
+        "expectedSchema": {
+          "columns": [
+            {
+              "name": "gender",
+              "type": "bigint"
+            },
+            {
+              "name": "client_age",
+              "type": "bigint"
+            },
+            {
+              "name": "year",
+              "type": "bigint"
+            },
+            {
+              "name": "motor_vehicle_age",
+              "type": "bigint"
+            },
+            {
+              "name": "motor_vehicle_power",
+              "type": "double"
+            },
+            {
+              "name": "motor_second_driver",
+              "type": "bigint"
+            },
+            {
+              "name": "num_policiesC",
+              "type": "bigint"
+            },
+            {
+              "name": "metro_code",
+              "type": "bigint",
+              "meaning": "Text"
+            },
+            {
+              "name": "motor_payment_method",
+              "type": "bigint"
+            },
+            {
+              "name": "home_payment_method",
+              "type": "bigint"
+            },
+            {
+              "name": "Insuredcapital_content_re",
+              "type": "double"
+            },
+            {
+              "name": "Insuredcapital_continent_re",
+              "type": "double"
+            },
+            {
+              "name": "appartment",
+              "type": "bigint"
+            },
+            {
+              "name": "Client_Seniority",
+              "type": "double"
+            },
+            {
+              "name": "NClaims1",
+              "type": "bigint"
+            },
+            {
+              "name": "NClaims2",
+              "type": "bigint"
+            },
+            {
+              "name": "Claims1",
+              "type": "double"
+            },
+            {
+              "name": "Claims2",
+              "type": "double"
+            },
+            {
+              "name": "Types",
+              "type": "bigint"
+            },
+            {
+              "name": "policy_id",
+              "type": "string",
+              "meaning": "Text"
+            },
+            {
+              "name": "client_age_lag",
+              "type": "bigint"
+            },
+            {
+              "name": "client_age_delta",
+              "type": "bigint"
+            },
+            {
+              "name": "year_lag",
+              "type": "bigint"
+            },
+            {
+              "name": "year_gap",
+              "type": "bigint"
+            },
+            {
+              "name": "motor_vehicle_age_lag",
+              "type": "bigint"
+            },
+            {
+              "name": "vehicle_age_delta",
+              "type": "bigint"
+            },
+            {
+              "name": "motor_vehicle_power_lag",
+              "type": "double"
+            },
+            {
+              "name": "vehicle_power_delta",
+              "type": "double"
+            },
+            {
+              "name": "motor_second_driver_lag",
+              "type": "bigint"
+            },
+            {
+              "name": "second_driver_delta",
+              "type": "bigint"
+            },
+            {
+              "name": "observed_tenure",
+              "type": "bigint"
+            }
+          ],
+          "userModified": true
+        },
+        "id": "Pk3L0dZl",
+        "displayName": "Required model features",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
