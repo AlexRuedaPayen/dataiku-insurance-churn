@@ -266,6 +266,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "\ndef process(last_values, dataset, partition_id):\n    tolerance \u003d 1e-6\n\n    df \u003d dataset.get_dataframe(\n        columns\u003d[\"proba_0\", \"proba_1\"]\n    )\n\n    if df.empty:\n        return \"ERROR\", \"Empty scoring dataset\"\n\n    # Compute absolute probability sum error\n    errors \u003d (df[\"proba_0\"] + df[\"proba_1\"] - 1).abs()\n\n    # Identify invalid rows\n    invalid \u003d errors.isna() | (errors \u003e tolerance)\n\n    n_invalid \u003d int(invalid.sum())\n    n_total \u003d len(df)\n    max_error \u003d errors.max()\n\n    if n_invalid \u003e 0:\n        return \"ERROR\", (\n            f\"{n_invalid}/{n_total} inconsistent probability pairs. \"\n            f\"Maximum deviation: {max_error:.2e}\"\n        )\n\n    return \"OK\", (\n        f\"All {n_total} probability pairs are consistent. \"\n        f\"Maximum deviation: {max_error:.2e}\"\n    )\n",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "W9fD65Ln",
+        "displayName": "Python code",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
