@@ -118,7 +118,7 @@
             }
           ]
         },
-        "expression": "(val(\u0027Client_Seniority\u0027) \u003e\u003d ${min_client_seniority_years})\n\u0026\u0026\n(val(\u0027num_policiesC\u0027) \u003e\u003d ${min_num_policies})",
+        "expression": "(val(\u0027Client_Seniority\u0027) \u003e\u003d ${min_client_seniority_years})",
         "$status": {
           "schema": {
             "columns": [
@@ -279,8 +279,8 @@
           "validated": true,
           "fullyTranslated": true,
           "ok": true,
-          "message": "Incorrect formula: \u0027 ( )*val(\u0027Client_Seniority\u0027) \u003e\u003d 10 ) \u0026\u0026 ( val(\u0027num_policiesC\u0027) \u003e\u003d 2 )\u0027 : Missing number, string, identifier, regex or parenthesized expression (Parsing error at offset 3)",
-          "sql": "\"Client_Seniority\" \u003e\u003d 10 AND \"num_policiesC\" \u003e\u003d 2"
+          "message": "Incorrect formula: \u0027(val(\u0027Client_Seniority\u0027) \u003e\u003d 10))\u0027 : Unexpected \u0027)\u0027 (Parsing error at offset 31)",
+          "sql": "\"Client_Seniority\" \u003e\u003d 10"
         },
         "distinct": false,
         "enabled": true
