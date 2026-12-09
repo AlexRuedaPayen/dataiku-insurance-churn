@@ -102,7 +102,9 @@
           "conditions": [
             {
               "input": "Client_Seniority",
+              "col": "gender",
               "$showList": false,
+              "num": 0,
               "items": [],
               "operator": "\u003e\u003d [number]"
             },
@@ -116,7 +118,7 @@
             }
           ]
         },
-        "expression": " ( val(\u0027Client_Seniority\u0027) \u003e\u003d ${min_client_seniority_years} ) \u0026\u0026 ( val(\u0027num_policiesC\u0027) \u003e\u003d ${min_num_policies} )",
+        "expression": " ( val(\u0027Client_Seniority\u0027) \u003e\u003d10 ) \u0026\u0026 ( val(\u0027num_policiesC\u0027) \u003e\u003d2)",
         "$status": {
           "schema": {
             "columns": [
