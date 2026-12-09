@@ -1206,5 +1206,8 @@
   "rank": false,
   "denseRank": false,
   "rowNumber": true,
-  "outputColumnNameOverrides": {}
+  "outputColumnNameOverrides": {
+    "rownumber": "risk_rank",
+    "policy_id_count": "eligible_count"
+  }
 }
