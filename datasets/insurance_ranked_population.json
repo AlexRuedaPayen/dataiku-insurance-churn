@@ -243,7 +243,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "wBRktADW",
-        "displayName": "No empty values exist in risk_rank",
+        "displayName": "Risk rank completeness",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
