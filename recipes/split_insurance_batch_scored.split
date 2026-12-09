@@ -3,14 +3,14 @@
   "centileSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
-  "defaultOutputIndex": 1,
   "preFilter": {
     "distinct": false,
     "enabled": false
   },
+  "defaultOutputIndex": 1,
   "seed": 1337,
   "randomColumns": [],
   "centileOrders": [],
@@ -18,22 +18,24 @@
   "randomSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "randomColumnsSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "computedColumns": [],
   "writeComputedColumnsInOutput": false,
+  "mode": "FILTERS",
   "centileTDigest": false,
   "valueSplits": [
     {
       "outputIndex": 0,
-      "caseSensitive": false
+      "caseSensitive": false,
+      "value": ""
     }
   ],
   "rangeSplits": [
@@ -94,8 +96,189 @@
     {
       "filter": {
         "uiData": {
-          "mode": "\u0026\u0026",
-          "conditions": []
+          "mode": "CUSTOM",
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "CUSTOM",
+          "conditions": [
+            {
+              "input": "Client_Seniority",
+              "$showList": false,
+              "items": [],
+              "operator": "\u003e\u003d [number]"
+            },
+            {
+              "input": "num_policiesC",
+              "col": "gender",
+              "$showList": false,
+              "num": 0,
+              "items": [],
+              "operator": "\u003e\u003d [number]"
+            }
+          ]
+        },
+        "expression": " ( val(\u0027Client_Seniority\u0027) \u003e\u003d ${min_client_seniority_years} ) \u0026\u0026 ( val(\u0027num_policiesC\u0027) \u003e\u003d ${min_num_policies} )",
+        "$status": {
+          "schema": {
+            "columns": [
+              {
+                "name": "gender",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age",
+                "type": "bigint"
+              },
+              {
+                "name": "year",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver",
+                "type": "bigint"
+              },
+              {
+                "name": "num_policiesC",
+                "type": "bigint"
+              },
+              {
+                "name": "metro_code",
+                "type": "string"
+              },
+              {
+                "name": "motor_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "home_payment_method",
+                "type": "bigint"
+              },
+              {
+                "name": "Insuredcapital_content_re",
+                "type": "double"
+              },
+              {
+                "name": "Insuredcapital_continent_re",
+                "type": "double"
+              },
+              {
+                "name": "appartment",
+                "type": "bigint"
+              },
+              {
+                "name": "Client_Seniority",
+                "type": "double"
+              },
+              {
+                "name": "NClaims1",
+                "type": "bigint"
+              },
+              {
+                "name": "NClaims2",
+                "type": "bigint"
+              },
+              {
+                "name": "Claims1",
+                "type": "double"
+              },
+              {
+                "name": "Claims2",
+                "type": "double"
+              },
+              {
+                "name": "Types",
+                "type": "bigint"
+              },
+              {
+                "name": "policy_id",
+                "type": "string"
+              },
+              {
+                "name": "client_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "client_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "year_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "year_gap",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_age_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "vehicle_age_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "motor_vehicle_power_lag",
+                "type": "double"
+              },
+              {
+                "name": "vehicle_power_delta",
+                "type": "double"
+              },
+              {
+                "name": "motor_second_driver_lag",
+                "type": "bigint"
+              },
+              {
+                "name": "second_driver_delta",
+                "type": "bigint"
+              },
+              {
+                "name": "observed_tenure",
+                "type": "bigint"
+              },
+              {
+                "name": "proba_0",
+                "type": "double"
+              },
+              {
+                "name": "proba_1",
+                "type": "double"
+              },
+              {
+                "name": "prediction",
+                "type": "string"
+              },
+              {
+                "name": "smmd_savedModelId",
+                "type": "string"
+              },
+              {
+                "name": "smmd_modelVersion",
+                "type": "string"
+              },
+              {
+                "name": "smmd_fullModelId",
+                "type": "string"
+              },
+              {
+                "name": "smmd_predictionTime",
+                "type": "date"
+              }
+            ]
+          },
+          "validated": true,
+          "fullyTranslated": true,
+          "ok": true,
+          "message": "Incorrect formula: \u0027 ( )*val(\u0027Client_Seniority\u0027) \u003e\u003d 10 ) \u0026\u0026 ( val(\u0027num_policiesC\u0027) \u003e\u003d 2 )\u0027 : Missing number, string, identifier, regex or parenthesized expression (Parsing error at offset 3)",
+          "sql": "\"Client_Seniority\" \u003e\u003d 10 AND \"num_policiesC\" \u003e\u003d 2"
         },
         "distinct": false,
         "enabled": true
