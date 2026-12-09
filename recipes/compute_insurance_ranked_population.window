@@ -5,6 +5,7 @@
   },
   "ntileValues": "10",
   "retrievedColumnsSelectionMode": "ALL",
+  "keys": [],
   "values": [
     {
       "last": false,
@@ -13,9 +14,11 @@
       "firstLastNotNull": false,
       "column": "gender",
       "count": false,
+      "$idx": 0,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -36,9 +39,11 @@
       "firstLastNotNull": false,
       "column": "client_age",
       "count": false,
+      "$idx": 1,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -59,9 +64,11 @@
       "firstLastNotNull": false,
       "column": "year",
       "count": false,
+      "$idx": 2,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -82,9 +89,11 @@
       "firstLastNotNull": false,
       "column": "motor_vehicle_age",
       "count": false,
+      "$idx": 3,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -105,9 +114,11 @@
       "firstLastNotNull": false,
       "column": "motor_vehicle_power",
       "count": false,
+      "$idx": 4,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -128,9 +139,11 @@
       "firstLastNotNull": false,
       "column": "motor_second_driver",
       "count": false,
+      "$idx": 5,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -151,9 +164,11 @@
       "firstLastNotNull": false,
       "column": "num_policiesC",
       "count": false,
+      "$idx": 6,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -174,9 +189,11 @@
       "firstLastNotNull": false,
       "column": "metro_code",
       "count": false,
+      "$idx": 7,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -197,9 +214,11 @@
       "firstLastNotNull": false,
       "column": "motor_payment_method",
       "count": false,
+      "$idx": 8,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -220,9 +239,11 @@
       "firstLastNotNull": false,
       "column": "home_payment_method",
       "count": false,
+      "$idx": 9,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -243,9 +264,11 @@
       "firstLastNotNull": false,
       "column": "Insuredcapital_content_re",
       "count": false,
+      "$idx": 10,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -266,9 +289,11 @@
       "firstLastNotNull": false,
       "column": "Insuredcapital_continent_re",
       "count": false,
+      "$idx": 11,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -289,9 +314,11 @@
       "firstLastNotNull": false,
       "column": "appartment",
       "count": false,
+      "$idx": 12,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -312,9 +339,11 @@
       "firstLastNotNull": false,
       "column": "Client_Seniority",
       "count": false,
+      "$idx": 13,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -335,9 +364,11 @@
       "firstLastNotNull": false,
       "column": "NClaims1",
       "count": false,
+      "$idx": 14,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -358,9 +389,11 @@
       "firstLastNotNull": false,
       "column": "NClaims2",
       "count": false,
+      "$idx": 15,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -381,9 +414,11 @@
       "firstLastNotNull": false,
       "column": "Claims1",
       "count": false,
+      "$idx": 16,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -404,9 +439,11 @@
       "firstLastNotNull": false,
       "column": "Claims2",
       "count": false,
+      "$idx": 17,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -427,9 +464,11 @@
       "firstLastNotNull": false,
       "column": "Types",
       "count": false,
+      "$idx": 18,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -449,10 +488,12 @@
       "max": false,
       "firstLastNotNull": false,
       "column": "policy_id",
-      "count": false,
+      "count": true,
+      "$idx": 19,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -461,6 +502,7 @@
       "avg": false,
       "lag": false,
       "leadValues": "1",
+      "$selected": true,
       "stddev": false,
       "value": true,
       "leadDiff": false,
@@ -473,9 +515,11 @@
       "firstLastNotNull": false,
       "column": "client_age_lag",
       "count": false,
+      "$idx": 20,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -496,9 +540,11 @@
       "firstLastNotNull": false,
       "column": "client_age_delta",
       "count": false,
+      "$idx": 21,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -519,9 +565,11 @@
       "firstLastNotNull": false,
       "column": "year_lag",
       "count": false,
+      "$idx": 22,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -542,9 +590,11 @@
       "firstLastNotNull": false,
       "column": "year_gap",
       "count": false,
+      "$idx": 23,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -565,9 +615,11 @@
       "firstLastNotNull": false,
       "column": "motor_vehicle_age_lag",
       "count": false,
+      "$idx": 24,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -588,9 +640,11 @@
       "firstLastNotNull": false,
       "column": "vehicle_age_delta",
       "count": false,
+      "$idx": 25,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -611,9 +665,11 @@
       "firstLastNotNull": false,
       "column": "motor_vehicle_power_lag",
       "count": false,
+      "$idx": 26,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -634,9 +690,11 @@
       "firstLastNotNull": false,
       "column": "vehicle_power_delta",
       "count": false,
+      "$idx": 27,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -657,9 +715,11 @@
       "firstLastNotNull": false,
       "column": "motor_second_driver_lag",
       "count": false,
+      "$idx": 28,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -680,9 +740,11 @@
       "firstLastNotNull": false,
       "column": "second_driver_delta",
       "count": false,
+      "$idx": 29,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -703,9 +765,11 @@
       "firstLastNotNull": false,
       "column": "observed_tenure",
       "count": false,
+      "$idx": 30,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "bigint",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -726,9 +790,11 @@
       "firstLastNotNull": false,
       "column": "proba_0",
       "count": false,
+      "$idx": 31,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -749,9 +815,11 @@
       "firstLastNotNull": false,
       "column": "proba_1",
       "count": false,
+      "$idx": 32,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "double",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -772,9 +840,11 @@
       "firstLastNotNull": false,
       "column": "prediction",
       "count": false,
+      "$idx": 33,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -795,9 +865,11 @@
       "firstLastNotNull": false,
       "column": "smmd_savedModelId",
       "count": false,
+      "$idx": 34,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -818,9 +890,11 @@
       "firstLastNotNull": false,
       "column": "smmd_modelVersion",
       "count": false,
+      "$idx": 35,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -841,9 +915,11 @@
       "firstLastNotNull": false,
       "column": "smmd_fullModelId",
       "count": false,
+      "$idx": 36,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "string",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -864,9 +940,11 @@
       "firstLastNotNull": false,
       "column": "smmd_predictionTime",
       "count": false,
+      "$idx": 37,
       "lagValues": "1",
       "sum": false,
       "concat": false,
+      "type": "date",
       "lead": false,
       "concatDistinct": false,
       "dateDiffUnit": "DAY",
@@ -884,20 +962,201 @@
   "legacyUnboundedWindowStreamBehavior": false,
   "windows": [
     {
-      "windowUpperBound": 0.0,
+      "windowLimitMode": "ROWS",
+      "windowUpperBound": 0,
       "enablePartitioning": false,
-      "enableOrdering": false,
+      "enableOrdering": true,
       "precedingRows": 0,
       "limitFollowing": false,
-      "orders": [],
+      "orders": [
+        {
+          "column": "proba_1",
+          "desc": true
+        },
+        {
+          "column": "policy_id",
+          "desc": false
+        },
+        {
+          "column": "year",
+          "desc": false
+        }
+      ],
       "limitPreceding": false,
       "followingRows": 0,
-      "windowLowerBound": 0.0,
-      "enableLimits": false
+      "windowLowerBound": 0,
+      "enableLimits": true
     }
   ],
   "computedColumns": [],
   "postFilter": {
+    "$status": {
+      "schema": {
+        "columns": [
+          {
+            "name": "gender",
+            "type": "bigint"
+          },
+          {
+            "name": "client_age",
+            "type": "bigint"
+          },
+          {
+            "name": "year",
+            "type": "bigint"
+          },
+          {
+            "name": "motor_vehicle_age",
+            "type": "bigint"
+          },
+          {
+            "name": "motor_vehicle_power",
+            "type": "double"
+          },
+          {
+            "name": "motor_second_driver",
+            "type": "bigint"
+          },
+          {
+            "name": "num_policiesC",
+            "type": "bigint"
+          },
+          {
+            "name": "metro_code",
+            "type": "string"
+          },
+          {
+            "name": "motor_payment_method",
+            "type": "bigint"
+          },
+          {
+            "name": "home_payment_method",
+            "type": "bigint"
+          },
+          {
+            "name": "Insuredcapital_content_re",
+            "type": "double"
+          },
+          {
+            "name": "Insuredcapital_continent_re",
+            "type": "double"
+          },
+          {
+            "name": "appartment",
+            "type": "bigint"
+          },
+          {
+            "name": "Client_Seniority",
+            "type": "double"
+          },
+          {
+            "name": "NClaims1",
+            "type": "bigint"
+          },
+          {
+            "name": "NClaims2",
+            "type": "bigint"
+          },
+          {
+            "name": "Claims1",
+            "type": "double"
+          },
+          {
+            "name": "Claims2",
+            "type": "double"
+          },
+          {
+            "name": "Types",
+            "type": "bigint"
+          },
+          {
+            "name": "policy_id",
+            "type": "string"
+          },
+          {
+            "name": "client_age_lag",
+            "type": "bigint"
+          },
+          {
+            "name": "client_age_delta",
+            "type": "bigint"
+          },
+          {
+            "name": "year_lag",
+            "type": "bigint"
+          },
+          {
+            "name": "year_gap",
+            "type": "bigint"
+          },
+          {
+            "name": "motor_vehicle_age_lag",
+            "type": "bigint"
+          },
+          {
+            "name": "vehicle_age_delta",
+            "type": "bigint"
+          },
+          {
+            "name": "motor_vehicle_power_lag",
+            "type": "double"
+          },
+          {
+            "name": "vehicle_power_delta",
+            "type": "double"
+          },
+          {
+            "name": "motor_second_driver_lag",
+            "type": "bigint"
+          },
+          {
+            "name": "second_driver_delta",
+            "type": "bigint"
+          },
+          {
+            "name": "observed_tenure",
+            "type": "bigint"
+          },
+          {
+            "name": "proba_0",
+            "type": "double"
+          },
+          {
+            "name": "proba_1",
+            "type": "double"
+          },
+          {
+            "name": "prediction",
+            "type": "string"
+          },
+          {
+            "name": "smmd_savedModelId",
+            "type": "string"
+          },
+          {
+            "name": "smmd_modelVersion",
+            "type": "string"
+          },
+          {
+            "name": "smmd_fullModelId",
+            "type": "string"
+          },
+          {
+            "name": "smmd_predictionTime",
+            "type": "date"
+          },
+          {
+            "name": "policy_id_count",
+            "type": "bigint"
+          },
+          {
+            "name": "rownumber",
+            "type": "bigint"
+          }
+        ],
+        "userModified": false
+      }
+    },
     "distinct": false,
     "enabled": false
   },
@@ -946,5 +1205,6 @@
   "ntile": false,
   "rank": false,
   "denseRank": false,
-  "rowNumber": false
+  "rowNumber": true,
+  "outputColumnNameOverrides": {}
 }
