@@ -132,8 +132,8 @@
       {"name":"smmd_modelVersion","type":"string"},
       {"name":"smmd_fullModelId","type":"string"},
       {"name":"smmd_predictionTime","type":"date"},
-      {"name":"policy_id_count","type":"bigint"},
-      {"name":"rownumber","type":"bigint"}
+      {"name":"eligible_count","type":"bigint"},
+      {"name":"risk_rank","type":"bigint"}
     ],
     "userModified": true
   },
