@@ -249,6 +249,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "import dataiku\nimport math\n\ndef process(last_values, dataset, partition_id):\n\n    variables \u003d dataiku.get_custom_variables()\n    rate \u003d float(variables[\"targeting_rate\"])\n\n    if not 0 \u003c\u003d rate \u003c\u003d 1:\n        return \"ERROR\", \"Invalid targeting rate\"\n\n    eligible \u003d dataiku.Dataset(\n        \"insurance_eligible_population\"\n    ).get_dataframe(columns\u003d[\"policy_id\"])\n\n    targeted \u003d dataset.get_dataframe(\n        columns\u003d[\"policy_id\"]\n    )\n\n    capacity \u003d math.floor(len(eligible) * rate)\n    n \u003d len(targeted)\n\n    if n \u003e capacity:\n        return \"ERROR\", f\"Capacity exceeded: {n}/{capacity}\"\n\n    return \"OK\", f\"Capacity respected: {n}/{capacity}\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "qjBCt4qz",
+        "displayName": "Custom compliance",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
