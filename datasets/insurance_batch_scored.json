@@ -332,7 +332,7 @@
         "softMaximum": 0.0,
         "softMaximumEnabled": false,
         "id": "M84ZtR5t",
-        "displayName": "No empty values exist in 4 columns",
+        "displayName": "Model metadata completeness",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
