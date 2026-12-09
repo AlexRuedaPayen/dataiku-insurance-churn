@@ -23,7 +23,7 @@
     "main": {
       "items": [
         {
-          "ref": "insurance_targeted_popualtion",
+          "ref": "insurance_targeted_population",
           "appendMode": false
         },
         {
