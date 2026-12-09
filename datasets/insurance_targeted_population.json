@@ -266,6 +266,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "import dataiku\nimport math\n\ndef process(last_values, dataset, partition_id):\n\n    variables \u003d dataiku.get_custom_variables()\n\n    rate \u003d float(variables[\"targeting_rate\"])\n    threshold \u003d float(variables[\"min_risk_score\"])\n\n    keys \u003d [\"policy_id\", \"year\"]\n\n    ranked \u003d dataiku.Dataset(\n        \"insurance_ranked_population\"\n    ).get_dataframe(\n        columns\u003dkeys + [\"risk_rank\", \"proba_1\"]\n    )\n\n    actual \u003d dataset.get_dataframe(columns\u003dkeys)\n\n    capacity \u003d math.floor(len(ranked) * rate)\n\n    expected \u003d ranked[\n        (ranked[\"risk_rank\"] \u003c\u003d capacity)\n        \u0026 (ranked[\"proba_1\"] \u003e\u003d threshold)\n    ]\n\n    if actual[keys].isna().any().any():\n        return \"ERROR\", \"Missing business keys\"\n\n    if actual.duplicated(keys).any():\n        return \"ERROR\", \"Duplicate targeted keys\"\n\n    expected_keys \u003d set(\n        expected[keys].itertuples(index\u003dFalse, name\u003dNone)\n    )\n\n    actual_keys \u003d set(\n        actual[keys].itertuples(index\u003dFalse, name\u003dNone)\n    )\n\n    missing \u003d expected_keys - actual_keys\n    unexpected \u003d actual_keys - expected_keys\n\n    if missing or unexpected:\n        return \"ERROR\", (\n            f\"Missing targets: {len(missing)}, \"\n            f\"Unexpected targets: {len(unexpected)}\"\n        )\n\n    return \"OK\", f\"All {len(actual)} targets correctly selected\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "dL6iwyzw",
+        "displayName": "Python code",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
