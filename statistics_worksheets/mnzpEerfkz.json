@@ -34,11 +34,11 @@
     "cards": [
       {
         "type": "univariate_header",
-        "showHistogram": false,
-        "showQuantile": false,
+        "showHistogram": true,
+        "showQuantile": true,
         "showFrequencyTable": false,
-        "showSummary": false,
-        "showBoxPlot": false,
+        "showSummary": true,
+        "showBoxPlot": true,
         "showCumulativeDistributionFunction": true,
         "xColumns": [
           {
@@ -55,12 +55,68 @@
             },
             "cards": [
               {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "proba_1",
+                  "type": "CONTINUOUS"
+                },
+                "id": "gYlVENT"
+              },
+              {
                 "type": "cdf_plot",
                 "column": {
                   "name": "proba_1",
                   "type": "CONTINUOUS"
                 },
                 "id": "dBi19Vh"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "proba_1",
+                  "type": "CONTINUOUS"
+                },
+                "id": "jmDjWrl"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "proba_1",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Z7FObL4"
               }
             ],
             "id": "vTRUzNF"
