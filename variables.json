@@ -1,5 +1,6 @@
 {
     "min_client_seniority_years": 10,
     "min_num_policies": 2,
-    "targeting_rate": 0.30
+    "targeting_rate": 0.20,
+    "min_risk_score": 0.30
 }
