@@ -264,6 +264,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "def process(last_values, dataset, partition_id):\n\n    df \u003d dataset.get_dataframe(\n        columns\u003d[\"eligible_count\"]\n    )\n\n    n \u003d len(df)\n\n    if n \u003d\u003d 0:\n        return \"ERROR\", \"Empty ranked population\"\n\n    if not df[\"eligible_count\"].eq(n).all():\n        return \"ERROR\", \"Inconsistent eligible count\"\n\n    return \"OK\", f\"Eligible count correctly set to {n}\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "Oj86bB1v",
+        "displayName": "Eligible count consistency",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
