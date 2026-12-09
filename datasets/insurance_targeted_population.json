@@ -215,7 +215,25 @@
   },
   "metricsChecks": {
     "monitor": false,
-    "checks": [],
+    "checks": [
+      {
+        "type": "python",
+        "code": "import dataiku\n\ndef process(last_values, dataset, partition_id):\n\n    variables \u003d dataiku.get_custom_variables()\n    threshold \u003d float(variables[\"min_client_seniority_years\"])\n\n    df \u003d dataset.get_dataframe(\n        columns\u003d[\"Client_Seniority\"]\n    )\n\n    invalid \u003d (~df[\"Client_Seniority\"].ge(threshold)).sum()\n\n    if invalid \u003e 0:\n        return \"ERROR\", f\"{invalid} ineligible observations\"\n\n    return \"OK\", \"All targets satisfy eligibility criteria\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "cCwd0wXz",
+        "displayName": "Eligibility compliance",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "checks": []
     }
