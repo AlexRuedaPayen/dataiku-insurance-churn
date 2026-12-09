@@ -247,6 +247,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "import numpy as np\n\ndef process(last_values, dataset, partition_id):\n\n    df \u003d dataset.get_dataframe(\n        columns\u003d[\"risk_rank\", \"proba_1\", \"policy_id\", \"year\"]\n    )\n\n    n \u003d len(df)\n\n    if n \u003d\u003d 0:\n        return \"ERROR\", \"Empty ranked population\"\n\n    ranked \u003d df.sort_values(\"risk_rank\")\n\n    expected \u003d df.sort_values(\n        [\"proba_1\", \"policy_id\", \"year\"],\n        ascending\u003d[False, True, True]\n    )\n\n    if not np.array_equal(\n        ranked[\"risk_rank\"].to_numpy(),\n        np.arange(1, n + 1)\n    ):\n        return \"ERROR\", \"Non-consecutive risk ranks\"\n\n    keys \u003d [\"policy_id\", \"year\"]\n\n    if not ranked[keys].reset_index(drop\u003dTrue).equals(\n        expected[keys].reset_index(drop\u003dTrue)\n    ):\n        return \"ERROR\", \"Incorrect risk ranking order\"\n\n    return \"OK\", f\"All {n} observations correctly ranked\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "iTq4Smbt",
+        "displayName": "Risk ranking consistency",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
