@@ -232,6 +232,23 @@
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
+      },
+      {
+        "type": "python",
+        "code": "import dataiku\n\ndef process(last_values, dataset, partition_id):\n\n    variables \u003d dataiku.get_custom_variables()\n    threshold \u003d float(variables[\"min_risk_score\"])\n\n    df \u003d dataset.get_dataframe(columns\u003d[\"proba_1\"])\n\n    invalid \u003d (~df[\"proba_1\"].ge(threshold)).sum()\n\n    if invalid \u003e 0:\n        return \"ERROR\", f\"{invalid} targets below minimum risk score\"\n\n    return \"OK\", f\"All targets satisfy risk threshold {threshold}\"",
+        "envSelection": {
+          "envMode": "USE_BUILTIN_MODE",
+          "envName": ""
+        },
+        "meta": {
+          "name": "",
+          "label": ""
+        },
+        "id": "mLmRST4T",
+        "displayName": "Minimum risk compliance",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
       }
     ],
     "displayedState": {
