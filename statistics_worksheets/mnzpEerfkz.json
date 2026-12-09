@@ -38,11 +38,15 @@
         "showQuantile": true,
         "showFrequencyTable": false,
         "showSummary": true,
-        "showBoxPlot": true,
-        "showCumulativeDistributionFunction": true,
+        "showBoxPlot": false,
+        "showCumulativeDistributionFunction": false,
         "xColumns": [
           {
             "name": "proba_1",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Client_Seniority",
             "type": "CONTINUOUS"
           }
         ],
@@ -56,7 +60,7 @@
             "cards": [
               {
                 "type": "numerical_histogram",
-                "showBoxPlot": true,
+                "showBoxPlot": false,
                 "showHistogram": true,
                 "binningMode": "AUTO",
                 "nbBins": 25,
@@ -66,14 +70,6 @@
                   "type": "CONTINUOUS"
                 },
                 "id": "gYlVENT"
-              },
-              {
-                "type": "cdf_plot",
-                "column": {
-                  "name": "proba_1",
-                  "type": "CONTINUOUS"
-                },
-                "id": "dBi19Vh"
               },
               {
                 "type": "univariate_summary",
@@ -120,6 +116,72 @@
               }
             ],
             "id": "vTRUzNF"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Client_Seniority",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": false,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Client_Seniority",
+                  "type": "CONTINUOUS"
+                },
+                "id": "paoUd18"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Client_Seniority",
+                  "type": "CONTINUOUS"
+                },
+                "id": "YuukXdU"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Client_Seniority",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Iddbnvq"
+              }
+            ],
+            "id": "owUuAsv"
           }
         ],
         "id": "399YwhB"
