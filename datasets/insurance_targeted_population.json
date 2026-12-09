@@ -279,7 +279,7 @@
           "label": ""
         },
         "id": "dL6iwyzw",
-        "displayName": "Python code",
+        "displayName": "Targeting integrity",
         "computeOnBuildMode": "PARTITION",
         "autoRun": true,
         "enabled": true
