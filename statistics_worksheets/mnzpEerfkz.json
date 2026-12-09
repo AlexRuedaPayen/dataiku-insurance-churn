@@ -31,7 +31,44 @@
     "type": "worksheet_root",
     "confidenceLevel": 0.95,
     "showConfidenceInterval": false,
-    "cards": [],
+    "cards": [
+      {
+        "type": "univariate_header",
+        "showHistogram": false,
+        "showQuantile": false,
+        "showFrequencyTable": false,
+        "showSummary": false,
+        "showBoxPlot": false,
+        "showCumulativeDistributionFunction": true,
+        "xColumns": [
+          {
+            "name": "proba_1",
+            "type": "CONTINUOUS"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "proba_1",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "proba_1",
+                  "type": "CONTINUOUS"
+                },
+                "id": "dBi19Vh"
+              }
+            ],
+            "id": "vTRUzNF"
+          }
+        ],
+        "id": "399YwhB"
+      }
+    ],
     "id": "uitx7C0"
   },
   "name": "Worksheet",
